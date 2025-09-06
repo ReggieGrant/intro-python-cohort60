@@ -38,3 +38,4 @@ for x in range(10):  # 0 to 5
 
 for x in range(0,len(fruit_list),1):
     print(fruit_list[x])
+# mini challenge
